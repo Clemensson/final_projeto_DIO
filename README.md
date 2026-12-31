@@ -29,7 +29,7 @@ O enunciado do desafio fala em status de pedido, mas esta base não tem essa col
 ## Estrutura
 
 ```
-data-pilot/
+final_projeto_DIO/
 ├── app.py                  # app Streamlit (painel + chat)
 ├── src/
 │   ├── prepare_data.py     # etapa 1: limpeza e arquivo limpo
@@ -46,8 +46,8 @@ data-pilot/
 ## Como instalar e rodar
 
 ```bash
-git clone https://github.com/<seu-usuario>/data-pilot.git
-cd data-pilot
+git clone https://github.com/Clemensson/final_projeto_DIO.git
+cd final_projeto_DIO
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
