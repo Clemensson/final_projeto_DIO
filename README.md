@@ -1,8 +1,3 @@
-# Data Pilot: análise de vendas com um agente de IA
-
-Painel de vendas em Python que também conversa: você pergunta em português e um modelo de linguagem responde usando as métricas que o código calculou.
-
-> **Regra do projeto:** o Python calcula, a IA só explica. O modelo nunca faz contas; ele escolhe qual função chamar e redige a resposta com o número que a função devolveu. Por isso dá para usar um modelo gratuito sem que ele invente valores.
 
 Projeto final da trilha **Santander – Dados com Python e IA** (DIO).
 
