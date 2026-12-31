@@ -1,6 +1,10 @@
 
 Projeto final da trilha **Santander – Dados com Python e IA** (DIO).
 
+![Painel de vendas](imagens/Captura%20de%20tela%202026-12-31%20160600.png)
+
+![Conversa com os dados](imagens/Captura%20de%20Tela%202.png)
+
 ## O que o app faz
 
 O app tem dois menus na barra lateral:
